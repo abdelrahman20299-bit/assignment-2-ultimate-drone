@@ -1,0 +1,1009 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+.flex {
+    display: flex;
+}
+
+#navigation {
+    background-color: #F5F3FF;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-bottom: violet 0.3px solid;
+    z-index: 1000;
+
+}
+
+.navbar {
+    width: 90%;
+    margin: 0px auto;
+    font-family: Exo, sans-serif;
+    font-weight: 500;
+    line-height: 24px;
+
+}
+
+.navbar .navbar-id {
+    float: left;
+    width: 50%;
+    padding: 20px;
+    color: #333;
+    font-size: 24px;
+
+
+}
+
+.navbar .navbar-id img {
+    float: left;
+    width: 32px;
+    background-color: #8E51FF;
+    margin-right: 5px;
+
+}
+
+.navbar .navbar-id h3 {
+    line-height: 32px;
+}
+
+.navbar .navbar-items {
+    float: right;
+
+}
+
+.navbar .navbar-items ul {
+    list-style-type: none;
+
+
+}
+
+.navbar .navbar-items li {
+    float: left;
+    padding: 25px 15px;
+
+}
+
+.navbar .navbar-items li a {
+
+    color: #333;
+    font-size: 16px;
+    text-decoration: none;
+    transition: .3s;
+
+
+}
+
+.navbar .navbar-items li a:hover {
+    color: blue;
+}
+
+/* ================= Item Card  ========================== */
+#home {
+    /* background-color: teal; */
+    margin-top: 13%;
+}
+
+.card {
+    /* background-color: tomato; */
+    width: 90%;
+    margin: 0px auto;
+    font-family: Exo, sans-serif;
+    font-weight: 500;
+}
+
+.card .card-img {
+    /* background-color: magenta; */
+    float: left;
+    position: relative;
+    padding: 20px;
+    border: #E0E3E7 0.3px solid;
+    border-radius: 15px;
+}
+
+
+.card .card-img p {
+    position: absolute;
+    top: 35px;
+    left: 35px;
+    background-color: #8E51FF;
+    border-radius: 15px;
+    padding: 5px 10px;
+    font-size: 14px;
+    color: white;
+}
+
+.card .card-img img {
+    width: 540px;
+    height: 500px;
+    border-radius: 20px;
+    width: 100%;
+
+}
+
+.card .card-item {
+    /* background: yellow; */
+    float: right;
+    width: 48%;
+
+}
+
+/* .card .card-item .item-specs {
+    background-color: cyan;
+} */
+
+.card .card-item .item-specs p {
+    float: left;
+    padding: 5px 10px;
+    margin-right: 10px;
+    background-color: #8E51FF;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+/* .card .card-item .item-info {
+    background-color: lightgray;
+} */
+
+.card .card-item .item-info h2 {
+    font-family: Exo, sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 60px;
+    color: #333;
+    padding-top: 10px;
+}
+
+.card .card-item .item-info p {
+    font-family: Exo, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 33px;
+    color: #333;
+}
+
+/* 
+.card .card-item .item-info .item-price {
+    background-color: fuchsia;
+} */
+
+.card .card-item .item-info .item-price p {
+    float: left;
+    padding: 10px;
+}
+
+.card .card-item .item-info .item-price .price {
+    font-family: Exo, sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #333;
+}
+
+.card .card-item .item-info .item-price .line-through {
+    font-family: Exo, sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #333;
+    text-decoration: line-through;
+    line-height: 40px;
+}
+
+.card .card-item .item-info .item-price .red {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: #e7000b;
+    background-color: rgba(252, 223, 223, 0.5);
+    border-radius: 15px;
+    padding: 5px 15px;
+    margin-top: 15px;
+}
+
+.card .card-item .item-info .interest {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #333;
+}
+
+/* 
+.card .card-item .card-buttons {
+    background-color: rgb(61, 60, 57);
+} */
+
+.card .card-item .card-buttons .Addtocart-Button {
+    width: 100%;
+    background-color: #8E51FF;
+    border-radius: 20px;
+    padding: 20px 0px;
+    margin-bottom: 15px;
+    font-family: Exo, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.card .card-item .card-buttons .wishlist-Button {
+    width: 100%;
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 20px 0px;
+    margin-bottom: 15px;
+    font-family: Exo, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #000;
+}
+
+.card .card-item .card-buttons .cart-button .Addtocart-Button img {
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    margin-right: 10px;
+
+
+}
+
+.card .card-item .card-buttons .cart-button .wishlist-Button img {
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    margin-right: 10px;
+
+}
+
+/* =======================specs========================= */
+#specs {
+    background-color: #F7F5FF;
+    margin-top: 6%;
+}
+
+.specs-contain {
+    /* background-color: magenta; */
+    width: 90%;
+    margin: 0px auto;
+    padding: 30px 0px;
+}
+
+.specs-contain .specs-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 0px;
+    border-radius: 5px;
+
+}
+
+.specs-contain .specs-title h2 {
+    font-family: Exo, sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #333;
+}
+
+.specs-contain .specs-title p {
+    font-family: Exo, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #333;
+}
+
+.specs-contain .specs-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+
+}
+
+
+.specs-contain .specs-items .specs-item {
+    width: 31%;
+    padding: 10px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+
+    border-radius: 20px;
+    background-color: white;
+}
+
+.specs-contain .specs-items .specs-item .spec-name {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: 0.7px;
+    color: #8e51ff;
+}
+
+.specs-contain .specs-items .specs-item .specs-desc {
+    font-family: Exo, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #333;
+}
+
+.specs-contain .specs-items .specs-item .spec-fulldesc {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #333;
+}
+
+.specs-contain .specs-items .specs-item .spec-res {
+    font-family: Exo, sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 38px;
+    color: #6b4ea0;
+}
+
+
+.specs-contain .specs-items .specs-item .img-container {
+    width: 45px;
+    height: 45px;
+    background-color: #EDE9FE;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.specs-contain .specs-items .specs-item .spec-feature {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: #777;
+}
+
+.specs-contain .specs-items .specs-item .img-container img {
+    width: 30px;
+    height: 30px;
+
+}
+
+.specs-contain .specs-items .specs-item p {
+    margin-bottom: 10px;
+}
+
+.specs-contain .specs-items .specs-item h3 {
+    margin-bottom: 10px;
+
+}
+
+.specs-contain .specs-items .specs-item .border {
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.creators {
+    background-color: #7F22FE;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+.creators .creators-item p {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #ddd6ff;
+}
+
+.creators .creators-item h3 {
+    font-family: Exo, sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #fff;
+}
+
+.creators .creators-item a {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #7008e7;
+    text-decoration: none;
+}
+
+/* ======================reviews======================== */
+#Revs {
+    margin-top: 6%;
+
+}
+
+.reviews-stars img {
+    width: 25px;
+    height: 25px;
+}
+
+.Reviews-Section {
+    width: 90%;
+    margin: 0px auto;
+    padding-bottom: 30px;
+}
+
+.Reviews-Section .Reviews-Title {
+    text-align: center;
+    padding: 30px;
+}
+
+.Reviews-Section .Reviews-Title h2 {
+    font-family: Exo, sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #333;
+}
+
+.Reviews-Section .Reviews-Title p {
+    font-family: Exo, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #333;
+}
+
+
+.Reviews-Section .reviews-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.Reviews-Section .reviews-container .reviews-general {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: sticky;
+    top: 75px;
+    border: #333 0.5px solid;
+    border-radius: 20px;
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-summery {
+    padding: 20px;
+    width: 100%;
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-summery h2 {
+    font-family: Exo, sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 60px;
+    color: #333;
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-bars .reviews-percentage {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-bars .reviews-percentage p {
+    width: 5%;
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-bars .reviews-percentage .progress-bar {
+    border: #333 solid 1px;
+    width: 80%;
+    height: 10px;
+    border-radius: 30px
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-bars .reviews-percentage .progress-bar .progress-78 {
+    width: 78%;
+    background-color: yellow;
+    height: 100%;
+    border-radius: 30px;
+
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-bars .reviews-percentage .progress-bar .progress-15 {
+    width: 15%;
+    background-color: yellow;
+    height: 100%;
+    border-radius: 30px;
+
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-bars .reviews-percentage .progress-bar .progress-5 {
+    width: 5%;
+    background-color: yellow;
+    height: 100%;
+    border-radius: 30px;
+
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-bars .reviews-percentage .progress-bar .progress-1-5 {
+    width: 1.5%;
+    background-color: yellow;
+    height: 100%;
+
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-bars .reviews-percentage .progress-bar .progress-0-5 {
+    width: 0.5%;
+    background-color: yellow;
+    height: 100%;
+}
+
+
+
+.Reviews-Section .reviews-container .reviews-general .reviews-nums {
+    padding: 20px;
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-nums .reviews-num h3 {
+    font-family: Exo, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #333;
+}
+
+.Reviews-Section .reviews-container .reviews-general .reviews-nums .reviews-num p {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #333;
+}
+
+.Reviews-Section .reviews-container .reviews-customers {
+    width: 65%;
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items {
+    margin-bottom: 20px;
+    border: #333 1px solid;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .rev-desc {
+    font-family: Exo, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;
+    color: #333;
+}
+
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .reviews-head {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .reviews-head .reviews-id {
+    display: flex;
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .reviews-head .reviews-id .reviews-pp img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    margin-right: 10px;
+
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .reviews-head .reviews-id .reviews-stars img {
+    width: 15px;
+    height: 15px;
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .reviews-head .reviews-id .name {
+    font-family: Exo, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #333;
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .reviews-head .reviews-id .job {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #333;
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .reviews-head .reviews-status .rev-stat {
+    font-family: Exo, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    color: #5d0ec0;
+    background-color: #EDE9FE;
+    border-radius: 30px;
+    padding: 3px;
+}
+
+.Reviews-Section .reviews-container .reviews-customers .reviews-items .reviews-head .reviews-status .rev-time {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #333;
+
+}
+
+.Reviews-Section .reviews-container .reviews-customers .load-more {
+    text-align: center;
+
+}
+
+.Reviews-Section .reviews-container .reviews-customers .load-more button {
+    background-color: #5d0ec0;
+    color: white;
+    padding: 20px;
+    border-radius: 30px;
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    transition: 0.3s;
+}
+
+
+.Reviews-Section .reviews-container .reviews-customers .load-more button:hover {
+    background-color: white;
+    color: #5d0ec0;
+}
+
+/* =====================================related products======================================= */
+#Related {
+    margin-top: 6%;
+
+}
+
+.related-container {
+    width: 90%;
+    margin: 0px auto;
+    padding-bottom: 30px;
+}
+
+.related-container .related-title {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.related-container .related-title h2 {
+    font-family: Exo, sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #333;
+}
+
+.related-container .related-title p {
+    font-family: Exo, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #333;
+}
+
+.related-container .related-items {
+    display: flex;
+    justify-content: space-between;
+}
+
+.related-container .related-items .related-item {
+    padding: 20px;
+    width: 23%;
+    border: #333 0.5px solid;
+    border-radius: 30px;
+
+}
+
+
+
+.related-container .related-items .related-item .related-photo {
+    position: relative;
+}
+
+.related-container .related-items .related-item .related-photo img {
+    border-radius: 20px;
+}
+
+.related-container .related-items .related-item .related-photo .p1 {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #fff;
+    background-color: #00BAA6;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.related-container .related-items .related-item .related-photo .p2 {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #fff;
+    background-color: #00C950;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.related-container .related-items .related-item .related-photo .p3 {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #fff;
+    background-color: #00B8DB;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.related-container .related-items .related-item .related-photo .p4 {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #fff;
+    background-color: #FF6900;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.related-container .related-items .related-item .related-photo img {
+    width: 100%;
+}
+
+.related-container .related-items .related-item .related-photo p {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+
+.related-container .related-items .related-item .related-data .related-name p {
+    font-family: Exo, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #333;
+}
+
+.related-container .related-items .related-item .related-data .related-desc {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #333;
+}
+
+.related-container .related-items .related-item .related-data .related-cost {
+    display: flex;
+    justify-content: space-between;
+}
+
+.related-container .related-items .related-item .related-data .related-cost .price {
+    font-family: Exo, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #333;
+}
+
+
+
+
+.related-container .related-items .related-item .related-data .related-cost .atc-button button {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #fff;
+    background-color: #8E51FF;
+    border-radius: 30px;
+    padding: 5px 20px;
+}
+
+.related-container .view-accessories {
+    text-align: center;
+}
+
+.related-container .view-accessories button {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #8E51FF;
+    background-color: #FFF;
+    transition: 0.3s;
+    border-radius: 30px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.related-container .view-accessories button:hover {
+    color: #FFF;
+    background-color: #8E51FF;
+}
+
+/* ==========================footer==========================*/
+#footer {
+    background-color: #101828;
+}
+
+.footer-container {
+    width: 90%;
+    margin: 0px auto;
+    padding: 30px;
+}
+
+.footer-container .footer-top {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.footer-container .footer-top .footer-item {
+    width: 24%;
+
+}
+
+.footer-container .footer-top .footer-item ul {
+    list-style: none;
+
+
+}
+
+.footer-container .footer-top .footer-item li {
+    padding: 6px;
+
+}
+
+.footer-container .footer-top .footer-item a {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-container .footer-top .footer-item a:hover {
+    color: white
+}
+
+
+.footer-container .footer-top .footer-item p {
+    font-family: Exo, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.footer-container .footer-top .footer-item h3 {
+    font-family: Exo, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #fff;
+}
+
+.footer-container .footer-top .footer-item .footer-logo {
+    background-color: #7F22FE;
+    display: flex;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    margin: 10px 0px;
+}
+
+.footer-container .footer-top .footer-item .footer-logo h3 {
+    font-family: Exo, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #fff;
+}
+
+.footer-container .footer-top .footer-item .footer-logo img {
+    width: 100%;
+    margin-right: 10px;
+    padding: 8px;
+}
+
+.footer-container .footer-top .footer-item .social-icons {
+    display: flex;
+    align-items: center;
+}
+
+.footer-container .footer-top .footer-item .social-icons a {
+    background-color: #1E2939;
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.footer-container .footer-top .footer-item .social-icons img {
+    width: 100%;
+    padding: 8px;
+}
+
+.footer-container .footer-border {
+    border: #333 solid 0.3px;
+    margin: 10px;
+}
+
+.footer-container .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-container .footer-bottom .footer-copyright {
+    font-family: Exo, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #fff;
+    padding: 20px;
+}
+
+.footer-container .footer-bottom .payment-icons {
+    display: flex;
+    align-items: center;
+
+}
+
+
+.footer-container .footer-bottom .payment-icons img {
+    width: 65px;
+    margin-left: 15px;
+    margin: 0px 10px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
